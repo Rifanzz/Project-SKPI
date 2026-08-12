@@ -106,7 +106,7 @@ def load_logs() -> pd.DataFrame:
 
 def check_api_health():
   try:
-    r = requests.get("http://127.0.0.1:8000/health", timeout=2)
+    r = requests.get("https://project-skpi.onrender.com/health", timeout=2)
     return r.status_code == 200
   except Exception:
     return False
