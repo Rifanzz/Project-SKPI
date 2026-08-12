@@ -8,7 +8,7 @@ import streamlit as st
 # -----------------------------------------------------------------------------
 # CONFIG & CONSTANTS
 # -----------------------------------------------------------------------------
-API_URL = "http://127.0.0.1:8000/predict"
+API_URL = "https://project-skpi.onrender.com/predict"
 LOG_FILE = "logs.csv"
 
 st.set_page_config(
