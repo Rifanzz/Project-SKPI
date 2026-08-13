@@ -240,7 +240,8 @@ with tab1:
 
             if confidence > 0:
               st.write(f"**Tingkat Keyakinan AI:** `{confidence}%`")
-              st.progress(int(confidence) / 100)
+              progress_value = min(max(float(confidence) / 100.0, 0.0), 1.0)
+              st.progress(progress_value)
 
             # Preview Notifikasi
             with st.expander(
